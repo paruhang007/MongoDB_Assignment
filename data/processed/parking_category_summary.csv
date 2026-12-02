@@ -1,0 +1,11 @@
+category,location_count,percentage
+time_based_free,10,25.0
+potentially_free,9,22.5
+customer_only_free,7,17.5
+restricted_access,4,10.0
+unknown,3,7.5
+duration_based_free,3,7.5
+closed,1,2.5
+validation_based_free,1,2.5
+conflicting_information,1,2.5
+paid_or_no_general_free,1,2.5

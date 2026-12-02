@@ -1,0 +1,12 @@
+source_key_1,parking_name_1,source_1,source_key_2,parking_name_2,source_2,similarity_score
+council_HW001,Duke Street,council,parking_order_2024_25,Duke Street,parking_order_2024,1.0
+council_HW002,Railway Place,council,parking_order_2024_23,Railway Place,parking_order_2024,1.0
+council_HW003,Desborough Square,council,parking_order_2024_27,Desborough Square,parking_order_2024,1.0
+council_HW004,Desborough Street,council,parking_order_2024_26,Desborough Street,parking_order_2024,1.0
+council_HW006,Handy Cross Park and Ride,council,retail_hospital_RET_005,Handy Cross Park and Ride,retail_hospital,1.0
+council_HW007,Totteridge Road,council,parking_order_2024_24,Totteridge Road,parking_order_2024,1.0
+council_HW009,George Street,council,parking_order_2024_29,George Street,parking_order_2024,1.0
+council_HW006,Handy Cross Park and Ride,council,parking_order_2024_62,Handy Cross Hub Park and Ride,parking_order_2024,0.926
+parking_order_2024_62,Handy Cross Hub Park and Ride,parking_order_2024,retail_hospital_RET_005,Handy Cross Park and Ride,retail_hospital,0.926
+council_HW003,Desborough Square,council,parking_order_2024_26,Desborough Street,parking_order_2024,0.824
+council_HW004,Desborough Street,council,parking_order_2024_27,Desborough Square,parking_order_2024,0.824

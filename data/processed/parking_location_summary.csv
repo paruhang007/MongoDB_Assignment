@@ -1,0 +1,41 @@
+parking_id,canonical_name,record_count,source_count,sources
+HW_P001,aldi high wycombe,1,1,retail_hospital
+HW_P002,asda,1,1,retail_hospital
+HW_P003,b q and halfords,1,1,retail_hospital
+HW_P004,booker recreation ground,1,1,parking_order_2024
+HW_P005,council offices rear,1,1,parking_order_2024
+HW_P006,desborough recreation ground,1,1,parking_order_2024
+HW_P007,desborough square,2,2,"council, parking_order_2024"
+HW_P008,desborough street,2,2,"council, parking_order_2024"
+HW_P009,duke street,2,2,"council, parking_order_2024"
+HW_P010,easton street multi storey,1,1,parking_order_2024
+HW_P011,eden shopping centre,1,1,retail_hospital
+HW_P012,george street,2,2,"council, parking_order_2024"
+HW_P013,handy cross park and ride,3,3,"council, parking_order_2024, retail_hospital"
+HW_P014,hazlemere recreation ground,1,1,parking_order_2024
+HW_P015,holmers farm recreation ground,1,1,parking_order_2024
+HW_P016,hughenden park coates lane,1,1,parking_order_2024
+HW_P017,hughenden park hughenden road,1,1,parking_order_2024
+HW_P018,hughenden road car park high wycombe,1,1,parking_order_2024
+HW_P019,kingsmead,1,1,council
+HW_P020,kingsmead fennels road,1,1,parking_order_2024
+HW_P021,kingsmead recreation ground,1,1,parking_order_2024
+HW_P022,lidl high wycombe,1,1,retail_hospital
+HW_P023,london road retail park,1,1,retail_hospital
+HW_P024,morrisons temple end,1,1,retail_hospital
+HW_P025,queen elizabeth ii playing fields,1,1,parking_order_2024
+HW_P026,railway place,2,2,"council, parking_order_2024"
+HW_P027,richardson street,1,1,parking_order_2024
+HW_P028,sainsbury s oxford road,1,1,retail_hospital
+HW_P029,tesco hazlemere express,1,1,retail_hospital
+HW_P030,tesco london road,1,1,retail_hospital
+HW_P031,the rye abbey way,1,1,parking_order_2024
+HW_P032,totteridge recreation ground,1,1,parking_order_2024
+HW_P033,totteridge road,2,2,"council, parking_order_2024"
+HW_P034,town hall,1,1,parking_order_2024
+HW_P035,wycombe area council office front,2,2,"council, parking_order_2024"
+HW_P036,wycombe hospital car park a,1,1,retail_hospital
+HW_P037,wycombe hospital car park b,1,1,retail_hospital
+HW_P038,wycombe hospital pay display car park,1,1,retail_hospital
+HW_P039,wycombe retail park,1,1,retail_hospital
+HW_P040,wycombe swan,2,2,"council, parking_order_2024"
